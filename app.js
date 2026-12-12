@@ -7,8 +7,8 @@ const icons = {
   shield: '<svg viewBox="0 0 24 24" fill="none"><path d="M12 3 20 6v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-3Z" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 };
 const accounts = [
-  { email: 'admin@eyelab.test', password: 'admin123', role: 'admin', name: 'Александр Морозов', initials: 'АМ' },
-  { email: 'candidate@eyelab.test', password: 'test123', role: 'candidate', name: 'Мария Иванова', initials: 'МИ' }
+  { email: 'admin@eyelab.test', password: 'admin123', role: 'admin', name: 'Арман Жангирбайулы', initials: 'АМ' },
+  { email: 'candidate@eyelab.test', password: 'test123', role: 'candidate', name: 'Маша Жангирбайкызы', initials: 'МИ' }
 ];
 let currentUser = null;
 let selectedNav = 'Обзор';
@@ -21,7 +21,7 @@ function renderLogin() {
       <div class="art-footer"><span>Создано для уверенных результатов</span><span>01 — 02</span></div>
     </div>
     <div class="login-side"><div class="mobile-brand brand"><span class="brand-mark">${icons.eye}</span><span>eyelab<span class="brand-dot">.</span></span></div><div class="login-card"><div class="login-heading"><span class="section-kicker">РАДЫ ВАС ВИДЕТЬ</span><h2>Войти в Eyelab</h2><p>Введите данные своей учётной записи</p></div>
-      <div class="role-switch" role="tablist"><button class="role-tab active" data-role="candidate">Я испытуемый</button><button class="role-tab" data-role="admin">Я администратор</button></div>
+      <div class="role-switch" role="tablist"><button class="role-tab active" data-role="candidate">Студент</button><button class="role-tab" data-role="admin">Администратор</button></div>
       <form id="login-form"><label for="email">Электронная почта</label><div class="input-wrap"><span class="input-icon">✉</span><input id="email" type="email" autocomplete="username" placeholder="name@company.com" required></div><label for="password">Пароль</label><div class="input-wrap"><span class="input-icon">⌑</span><input id="password" type="password" autocomplete="current-password" placeholder="Введите пароль" required><button type="button" class="reveal" aria-label="Показать пароль">◉</button></div><div class="form-meta"><label class="remember"><input type="checkbox" checked><span>Запомнить меня</span></label><button class="text-button" type="button" id="forgot">Забыли пароль?</button></div><p id="error" class="error" aria-live="polite"></p><button class="submit" type="submit">Войти <span>→</span></button></form>
       <div class="demo-box"><div class="demo-head"><span class="demo-spark">✳</span><div><strong>Демо-режим</strong><small>Данные для тестового входа</small></div></div><div class="demo-credentials"><span id="demo-email"></span><span id="demo-pass"></span></div><button id="fill-demo" class="fill-demo">Заполнить автоматически <span>↗</span></button></div>
       <p class="privacy-note">Продолжая, вы соглашаетесь с <a href="#terms">условиями использования</a><br>и <a href="#privacy">политикой конфиденциальности</a>.</p>
